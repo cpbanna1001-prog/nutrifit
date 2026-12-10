@@ -1,0 +1,25 @@
+.dart_tool/
+.idea/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+key.properties
+*firebase-adminsdk*.json
+*service-account*.json
+.firebase/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
